@@ -1,0 +1,8 @@
+streamlit
+plotly
+pandas
+numpy
+faiss-cpu
+xarray
+google-generativeai
+python-doten
